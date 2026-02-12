@@ -1,0 +1,572 @@
+/* ========== GLOBAL STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, color 0.2s ease, border-color 0.2s, box-shadow 0.2s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a0c0f;
+    color: #e0e6f0;
+    line-height: 1.6;
+    padding: 1.5rem 1rem;
+    position: relative;
+    min-height: 100vh;
+}
+
+/* ===== ARABIC MODE ===== */
+body.arabic-mode {
+    direction: rtl;
+    font-family: 'Cairo', 'Inter', sans-serif;
+}
+
+body.arabic-mode .glitch-text {
+    letter-spacing: 2px;
+}
+
+body.arabic-mode .about-card {
+    border-left: none;
+    border-right: 10px solid magenta;
+}
+
+body.arabic-mode .nav-links,
+body.arabic-mode .glitch-text {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* ===== LIGHT MODE ===== */
+body.light-mode {
+    background-color: #f4f7fc;
+    color: #0a1e2a;
+}
+
+body.light-mode .hero,
+body.light-mode .cert-card,
+body.light-mode .social-section,
+body.light-mode .footer,
+body.light-mode .challenge-banner,
+body.light-mode .navbar,
+body.light-mode .about-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border-color: #0099cc;
+    color: #022b40;
+}
+
+body.light-mode .cert-card {
+    background: white;
+    border: 1px solid #00a1b0;
+    box-shadow: 0 6px 16px rgba(0,120,130,0.1);
+}
+
+body.light-mode .glitch-text {
+    color: #003d4d;
+    text-shadow: 2px 0 0 #ff66aa, -2px 0 0 #00cccc;
+}
+
+body.light-mode .social-item {
+    background: #d4e9ff;
+    color: #003d66;
+    border-color: #0077aa;
+    box-shadow: 0 5px 0 #004466;
+}
+
+body.light-mode .skill-badge {
+    background: #e0f0fe;
+    border-color: #007799;
+    color: #003f55;
+}
+
+body.light-mode .university-badge {
+    background: linear-gradient(145deg, #ffeedd, #ffddaa);
+    color: #003366;
+    border-color: #ff8800;
+}
+
+/* ===== DARK MODE (DEFAULT) ===== */
+body.dark-mode {
+    background-color: #0a0c0f;
+    color: #e0e6f0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    background: rgba(10, 20, 30, 0.7);
+    backdrop-filter: blur(12px);
+    border-radius: 60px;
+    border: 1px solid #00ffff66;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 1rem;
+    z-index: 100;
+    width: 100%;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    font-weight: 600;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: inherit;
+    text-decoration: none;
+    padding: 0.4rem 0.2rem;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s;
+    letter-spacing: 0.5px;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+    border-bottom-color: #00ffff;
+    color: #00ffff;
+}
+
+/* ===== CONTROL BUTTONS ===== */
+.control-buttons {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.control-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: #00000033;
+    padding: 0.4rem 1rem;
+    border-radius: 40px;
+    border: 1px solid cyan;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+    font-size: 0.85rem;
+}
+
+.control-btn:hover {
+    background: #004466;
+    border-color: #ff44ff;
+}
+
+.control-btn i {
+    font-size: 1rem;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1.2rem;
+    border-radius: 40px;
+    background: rgba(5, 10, 20, 0.5);
+    backdrop-filter: blur(6px);
+    border: 1px solid #ff44aa60;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.glitch-text {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: white;
+    text-shadow: 3px 0 0 #ff00c8, -3px 0 0 #00ffff;
+    word-break: break-word;
+}
+
+.badge-id {
+    background: #0f172a;
+    padding: 0.3rem 1.5rem;
+    border-radius: 60px;
+    border: 1px solid cyan;
+    font-weight: 700;
+    margin-top: 0.8rem;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.jordan-tag {
+    font-weight: 800;
+    color: #ffaa66;
+    letter-spacing: 2px;
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.university-badge {
+    display: inline-block;
+    background: linear-gradient(145deg, #0a2a3a, #031016);
+    border: 1px solid #ffaa00;
+    border-radius: 30px;
+    padding: 0.3rem 1.2rem;
+    margin-top: 0.8rem;
+    font-weight: 600;
+    color: #ffcc99;
+    font-size: 0.95rem;
+}
+
+.hero-terminal {
+    margin-top: 1.2rem;
+    background: #00000030;
+    padding: 0.3rem 1.5rem;
+    border-radius: 60px;
+    border: 1px dashed cyan;
+    font-size: 0.9rem;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about-card {
+    background: rgba(0, 255, 255, 0.05);
+    border: 1px solid #00ffff;
+    border-radius: 32px;
+    padding: 1.8rem 1.5rem;
+    margin: 2rem 0;
+    backdrop-filter: blur(6px);
+    border-left: 10px solid magenta;
+    width: 100%;
+}
+
+.about-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    font-weight: 400;
+    max-width: 900px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+}
+
+.skill-badge {
+    background: #112233;
+    padding: 0.4rem 1.2rem;
+    border-radius: 40px;
+    border: 1px solid #0ff;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+/* ===== CERTIFICATIONS GRID ===== */
+.certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+    width: 100%;
+}
+
+.cert-card {
+    background: rgba(18, 25, 40, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid #00ffff;
+    border-radius: 24px;
+    padding: 1.5rem 1.2rem;
+    transition: 0.25s;
+    box-shadow: 0 8px 0 #001e1e;
+    width: 100%;
+}
+
+.cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px cyan, 0 8px 0 #003333;
+    border-color: #ff44ff;
+}
+
+.cert-icon {
+    font-size: 2rem;
+    color: #00ffff;
+}
+
+.cert-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.cert-org {
+    color: #aaaaff;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+.cert-badge-small {
+    display: inline-block;
+    background: #0f0f1f;
+    border: 1px solid lime;
+    border-radius: 30px;
+    padding: 0.2rem 0.8rem;
+    font-size: 0.7rem;
+    color: #aaffaa;
+    margin-top: 0.8rem;
+}
+
+.cert-date, .cert-name, .cert-desc {
+    font-size: 0.9rem;
+}
+
+/* ===== CHALLENGE BANNER ===== */
+.challenge-banner {
+    background: #0b1018;
+    border: 2px solid #00ffff;
+    border-radius: 30px;
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 25px #0ff;
+    margin: 2rem 0;
+    width: 100%;
+    gap: 1rem;
+}
+
+.badge-25 {
+    background: black;
+    border-radius: 50%;
+    padding: 0.5rem 0.9rem;
+    font-size: 1.6rem;
+    border: 3px solid yellow;
+    color: yellow;
+    font-weight: 900;
+}
+
+.challenge-text {
+    font-size: 1.3rem;
+    font-weight: 800;
+    background: linear-gradient(45deg, cyan, magenta);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.challenge-tag {
+    color: #aaffaa;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ===== SOCIAL SECTION ===== */
+.social-section {
+    background: rgba(7, 11, 22, 0.8);
+    backdrop-filter: blur(12px);
+    border-radius: 48px;
+    padding: 2rem 1.5rem;
+    border: 1px solid #ff44cc;
+    margin: 2.5rem 0;
+    width: 100%;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid magenta;
+    display: inline-block;
+    padding-bottom: 0.3rem;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.social-item {
+    flex: 1 1 130px;
+    background: #0e1a26;
+    border-radius: 50px;
+    padding: 0.8rem 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #0ff;
+    transition: 0.2s;
+    box-shadow: 0 5px 0 #002b36;
+    font-size: 0.9rem;
+}
+
+.social-item:hover {
+    background: #102b3f;
+    border-color: #ff66aa;
+    box-shadow: 0 0 22px #ff44aa, 0 5px 0 #330022;
+    transform: translateY(-3px);
+}
+
+.social-item i {
+    font-size: 1.5rem;
+}
+
+.social-tags {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.8rem;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    margin-top: 3rem;
+    text-align: center;
+    border-top: 1px solid #0ff;
+    padding-top: 1.8rem;
+    width: 100%;
+}
+
+.footer-name {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.footer-tags {
+    margin-top: 0.5rem;
+    color: #99ddff;
+    font-size: 0.9rem;
+}
+
+.matrix-code {
+    font-family: monospace;
+    color: #0f0;
+    font-size: 0.8rem;
+    word-break: break-all;
+}
+
+.footer-root {
+    font-size: 0.85rem;
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+@media screen and (max-width: 1024px) {
+    body { padding: 1.2rem 1rem; }
+    .glitch-text { font-size: 2.2rem; }
+    .navbar { padding: 0.7rem 1.2rem; }
+    .nav-links { gap: 1.2rem; }
+}
+
+@media screen and (max-width: 768px) {
+    body { padding: 1rem 0.8rem; }
+    .glitch-text { font-size: 1.9rem; }
+    .badge-id { font-size: 1rem; padding: 0.2rem 1rem; }
+    .jordan-tag { font-size: 1rem; }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        padding: 1rem;
+    }
+    .nav-links {
+        justify-content: center;
+        gap: 1rem;
+    }
+    .control-buttons {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .about-title { font-size: 1.5rem; }
+    .challenge-banner { 
+        flex-direction: column; 
+        text-align: center;
+        justify-content: center;
+    }
+    .challenge-text { font-size: 1.2rem; }
+}
+
+@media screen and (max-width: 480px) {
+    body { padding: 0.8rem 0.6rem; }
+    .glitch-text { font-size: 1.6rem; letter-spacing: 2px; }
+    .badge-id { font-size: 0.9rem; padding: 0.2rem 0.8rem; }
+    
+    .nav-links {
+        gap: 0.8rem;
+        font-size: 0.85rem;
+    }
+    .nav-links a { font-size: 0.85rem; }
+    
+    .control-btn {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.75rem;
+    }
+    
+    .hero { padding: 1.5rem 1rem; }
+    .about-card { padding: 1.2rem; }
+    .about-title { font-size: 1.3rem; }
+    .about-text { font-size: 1rem !important; }
+    
+    .skill-badge {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.75rem;
+    }
+    
+    .cert-card { padding: 1.2rem; }
+    .cert-title { font-size: 1.2rem; }
+    
+    .social-section { padding: 1.5rem 1rem; }
+    .social-item {
+        flex: 1 1 100%;
+        padding: 0.7rem;
+        font-size: 0.85rem;
+    }
+    
+    .challenge-banner { padding: 1rem; }
+    .badge-25 { font-size: 1.3rem; padding: 0.4rem 0.7rem; }
+    .challenge-text { font-size: 1.1rem; }
+    
+    .footer { font-size: 0.85rem; }
+    .footer-name { font-size: 1.3rem; }
+}
+
+@media screen and (max-width: 360px) {
+    .glitch-text { font-size: 1.4rem; }
+    .nav-links { gap: 0.6rem; }
+    .nav-links a { font-size: 0.75rem; }
+    .control-btn { padding: 0.2rem 0.6rem; }
+}
+
+/* Section IDs for smooth scroll */
+section {
+    scroll-margin-top: 5rem;
+}
